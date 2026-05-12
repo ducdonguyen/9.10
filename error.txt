@@ -1,5 +1,5 @@
 1. pom.xml sử dụng log back 9.9.9
-
+2. surefire 2.12.4
 
 
 Error:  The goal you specified requires a project to execute but there is no POM in this directory (/home/runner/work/9.10/9.10). Please verify you invoked Maven from the correct directory. -> [Help 1]
